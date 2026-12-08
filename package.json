@@ -1,0 +1,22 @@
+{
+  "name": "slop-lens",
+  "private": true,
+  "packageManager": "bun@1.3.14",
+  "scripts": {
+    "dev": "wxt",
+    "build": "bun run typecheck && wxt build",
+    "typecheck": "wxt prepare && tsc --noEmit",
+    "postinstall": "wxt prepare",
+    "test:core": "bun test tests/core.test.ts tests/protocol.test.ts",
+    "test:relay": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p 'test_relay.py'",
+    "install:local": "bun scripts/install-local.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.5",
+    "@types/chrome": "0.3.10",
+    "typescript": "7.0.2",
+    "wxt": "0.21.5"
+  },
+  "version": "0.1.0",
+  "type": "module"
+}
