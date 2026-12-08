@@ -9,6 +9,9 @@
     "postinstall": "wxt prepare",
     "test:core": "bun test tests/core.test.ts tests/protocol.test.ts",
     "test:relay": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p 'test_relay.py'",
+    "test:chrome": "bun tests/chrome-scroll.test.mjs",
+    "test:github": "bun tests/chrome-github.test.mjs",
+    "test:ui": "bun tests/chrome-ui.test.mjs",
     "install:local": "bun scripts/install-local.ts"
   },
   "devDependencies": {
