@@ -1,0 +1,16 @@
+{
+  "enabled": false,
+  "mode": "stub",
+  "extensionId": "COPY_YOUR_EXTENSION_ID",
+  "publicURLs": [],
+  "retentionReviewed": false,
+  "billingReviewed": false,
+  "termsReviewed": false,
+  "unitCostCents": null,
+  "dailyLimitCents": 200,
+  "totalLimitCents": 1000,
+  "dailyRequestLimit": 40,
+  "totalRequestLimit": 200,
+  "model": null,
+  "pricePer100WordsCents": 5
+}

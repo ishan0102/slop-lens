@@ -1,0 +1,25 @@
+# Dependencies and local output
+node_modules/
+.local/
+.chrome-*/
+tests/.stub-run-*/
+__pycache__/
+*.pyc
+*.zip
+.DS_Store
+
+# Owner credentials and relay state
+.env
+.env.*
+!.env.example
+relay/config.local.json
+relay/*token*
+relay/*key*
+relay/budget-*.json
+relay/relay.lock
+
+# Generated WXT files and installed unpacked build
+.wxt/
+.output/
+extension/
+.install-*/
